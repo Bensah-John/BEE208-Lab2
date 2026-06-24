@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int choice;
+    
+    cout << "Electrical Component Menu:" << endl;
+    cout << "1. Resistor" << endl;
+    cout << "2. Capacitor" << endl;
+    cout << "3. Diode" << endl;
+    cout << "4. Transistor" << endl;
+    cout << "5. LED" << endl;
+    cout << "Enter your choice (1-5): ";
+    cin >> choice;
+
+   
+    switch (choice) {
+        case 1:
+            cout << "Resistor: Used to limit current in a circuit." << endl;
+             break;
+        case 2:
+            cout << "Capacitor: Used to store electrical energy." << endl;
+             break;
+        case 3:
+            cout << "Diode: Allows current flow in one direction." << endl;
+             break;
+        case 4:
+            cout << "Transistor: Used to switch or amplify signals." << endl;
+             break;
+        case 5:
+            cout << "LED: Emits light when current flows through it." << endl;
+             break;
+        default:
+            cout << "Invalid selection" << endl;
+             break;
+    }
+
+    return 0;
+}
